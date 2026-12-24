@@ -6,13 +6,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 3 hrs 53 mins
+Total Time: 6 hrs 18 mins
 
-JavaScript   3 hrs 45 mins         ████████████████████████░   96.45 %
-Python       5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.57 %
-HTML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 %
-Git Config   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 %
-Markdown     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 %
+JavaScript   4 hrs 56 mins         ███████████████████▓░░░░░   78.39 %
+Blender      54 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.39 %
+Markdown     19 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.18 %
+Python       5 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.59 %
+HTML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 %
 ```
 
 <!--END_SECTION:waka-->
